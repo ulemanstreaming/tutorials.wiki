@@ -5,13 +5,13 @@
 <h3>Lab instructions</h3>
 <p>The instructions for this lab are in PDF format. This allows you to download the instructions, print them if you like, and work on the lab offline.</p>
 <p><a href="https://github.com/ulemanstreaming/tutorials/raw/4.1-update/introlab/Streams%204%20Lab%20Guide%201.1a%20qse.pdf" target="_blank"><span class="pn-btn">Download PDF (4 MB)</span></a></p>
-<h3 id="downloadInstaller">Lab installation</h3>
+<a name="downloadInstaller"></a><h3>Lab installation</h3>
 <p>Beginning with version 4.0.1, the QSE VM does not come with the lab preinstalled, so you have to install it yourself. The rest of this page covers the details.</p>
 <p><a href="https://github.com/ulemanstreaming/tutorials/raw/4.1-update/introlab/IntroLab_4.1.zip" target="_blank"><span class="pn-btn">Download Installation Package (4 MB)</span></a></p>
 <p>These instructions guide you through the installation of all required components of the Introductory Lab for Streams 4.1. They assume you are using the <a href="https://www.ibm.com/services/forms/preLogin.do?source=swg-ibmistvi&S_TACT=M161075W">QSE VM</a>, but with minor adjustments for differences in environment they can can be used for any system with a Streams 4.1 installation.</p>
 <p>The essence of this process is:</p>
 <ol>
-<li>Download the installation package (<a href="https://github.com/ulemanstreaming/tutorials/raw/4.1-update/introlab/IntroLab_4.1.zip</a>; see <a href="#downloadInstaller">link</a> above)</li>
+<li>Download the installation package <a href="https://github.com/ulemanstreaming/tutorials/raw/4.1-update/introlab/IntroLab_4.1.zip">IntroLab_4.1.zip</a>; see <a href="#downloadInstaller">link</a> above</li>
 <li>Extract the contents of the installation zip file</li>
 <li>Run the installation script (IntroLab_4.1_Install.sh)</li>
 </ol>
