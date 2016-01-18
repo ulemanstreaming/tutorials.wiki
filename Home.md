@@ -4,7 +4,7 @@
 <p>This is an introductory-level lab and the best way to learn the basics of Streams application programming.</p>
 <h3>Lab instructions</h3>
 <p>The instructions for this lab are in PDF format. This allows you to download the instructions, print them if you like, and work on the lab offline.</p>
-<p><a href="https://github.com/ulemanstreaming/tutorials/raw/4.1-update/introlab/Streams%204%20Lab%20Guide%201.1a%20qse.pdf" target="_blank"><span class="pn-btn">Download PDF (4 MB)</span></a></p>
+<p><a href="https://github.com/ulemanstreaming/tutorials/raw/4.1-update/introlab/Streams%204.1%20Lab%20Guide%201.0a%20qse.pdf" target="_blank"><span class="pn-btn">Download PDF (4 MB)</span></a></p>
 <a name="downloadInstaller"></a><h3>Lab installation</h3>
 <p>Beginning with version 4.0.1, the QSE VM does not come with the lab preinstalled, so you have to install it yourself. The rest of this page covers the details.</p>
 <p><a href="https://github.com/ulemanstreaming/tutorials/raw/4.1-update/introlab/IntroLab_4.1.zip" target="_blank"><span class="pn-btn">Download Installation Package (4 MB)</span></a></p>
