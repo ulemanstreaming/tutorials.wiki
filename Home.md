@@ -36,7 +36,7 @@
 <li>Close the Archive Manager.</li>
 </ul>
 </li>
-<li>Double-click on the <strong>IntroLab_4.0.1_Install.sh</strong> shell script; in the dialog, click <strong>Run in terminal</strong>.</li>
+<li>Double-click on the <strong>IntroLab_4.1_Install.sh</strong> shell script; in the dialog, click <strong>Run in terminal</strong>.</li>
 <li>A <strong>Terminal</strong> window opens up, displaying progress. More detailed progress messages are written to the <code>IntroLab_4.1_Install.log</code> file (in the same folder). Installation will take up to five minutes or so, in part depending on the speed of your internet connection; it includes building a required toolkit, which involves downloading additional components, and building all the lab projects. When the installation is complete, <strong>press any key</strong> to terminate the script and close the Terminal.</li>
 </ol>
 <p>The script removes itself as well as the installation files archive, so after successful completion you only have the downloaded zip file, the installation log, and an uninstall script in your home folder (in addition to any files already there before you started).</p>
